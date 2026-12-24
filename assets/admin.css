@@ -1,0 +1,31 @@
+.site-pulse-badge {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 10px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.site-pulse-badge--ok {
+	background: #d7f0dd;
+	color: #0a4b1e;
+}
+
+.site-pulse-badge--warning {
+	background: #fcf0c3;
+	color: #614200;
+}
+
+.site-pulse-badge--critical {
+	background: #fbdcdc;
+	color: #8a1f1f;
+}
+
+.site-pulse-issues {
+	margin: 0 0 12px 18px;
+	list-style: disc;
+}
+
+.site-pulse-history {
+	max-width: 900px;
+}
