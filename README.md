@@ -11,6 +11,16 @@ A WordPress plugin that watches the things a maintenance provider gets asked abo
 
 Requires WordPress 6.5 and PHP 7.4.
 
+## Screenshots
+
+**Dashboard widget**, on a local site, where debug mode and missing HTTPS are expected and not reported as issues:
+
+<img src="docs/dashboard-widget.png" alt="Site Pulse dashboard widget showing an All good badge above a table of WordPress, PHP, update, debug and HTTPS details" width="486">
+
+**Settings and history:**
+
+<img src="docs/settings-page.png" alt="Site Pulse settings page with alert, frequency and threshold options, and a history table of past checks" width="800">
+
 ## Run it locally
 
 You need Docker and `npm install -g @wordpress/env`.
